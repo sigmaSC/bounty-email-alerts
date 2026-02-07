@@ -1,0 +1,13 @@
+{
+  "name": "bounty-email-alerts",
+  "version": "1.0.0",
+  "description": "Email notification service for bounty board events",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
